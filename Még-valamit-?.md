@@ -1,0 +1,1 @@
+sziasztok![Boldog Karácsonyt](http://kozepsuli.hu/wp-content/uploads/2016/12/vicces_karacsonyi_006-800x600.jpg)
